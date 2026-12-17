@@ -35,6 +35,13 @@
     "table": "look-pastel-portrait"
   },
   {
+    "id": "cool-portrait",
+    "name": "Cool portrait",
+    "inspiredBy": "Fujifilm Pro 160C",
+    "group": "fuji",
+    "table": "look-cool-portrait"
+  },
+  {
     "id": "warm-portrait",
     "name": "Warm portrait",
     "inspiredBy": "Fujifilm Pro 800Z",
@@ -84,11 +91,46 @@
     "table": "look-classic-slide"
   },
   {
+    "id": "cool-slide",
+    "name": "Cool slide",
+    "inspiredBy": "Kodak Ektachrome 100 VS",
+    "group": "colour",
+    "table": "look-cool-slide"
+  },
+  {
+    "id": "holiday",
+    "name": "Holiday",
+    "inspiredBy": "Agfa Vista 200",
+    "group": "colour",
+    "table": "look-holiday"
+  },
+  {
+    "id": "night-negative",
+    "name": "Night negative",
+    "inspiredBy": "Kodak Portra 800",
+    "group": "colour",
+    "table": "look-night-negative"
+  },
+  {
+    "id": "cross-process",
+    "name": "Cross process",
+    "inspiredBy": "Lomography X-Pro Slide 200",
+    "group": "colour",
+    "table": "look-cross-process"
+  },
+  {
     "id": "faded-instant",
     "name": "Faded instant",
     "inspiredBy": "Polaroid 669",
     "group": "colour",
     "table": "look-faded-instant"
+  },
+  {
+    "id": "street-mono",
+    "name": "Street mono",
+    "inspiredBy": "Ilford HP5 Plus 400",
+    "group": "blackAndWhite",
+    "table": "look-street-mono"
   },
   {
     "id": "classic-mono",
@@ -105,10 +147,136 @@
     "table": "look-smooth-mono"
   },
   {
+    "id": "night-mono",
+    "name": "Night mono",
+    "inspiredBy": "Ilford Delta 3200",
+    "group": "blackAndWhite",
+    "table": "look-night-mono"
+  },
+  {
     "id": "retro-mono",
     "name": "Retro mono",
     "inspiredBy": "Rollei Retro 80s",
     "group": "blackAndWhite",
     "table": "look-retro-mono"
+  },
+  {
+    "id": "fine-portrait",
+    "name": "Fine portrait",
+    "inspiredBy": "Kodak Portra 160",
+    "group": "colour",
+    "table": "look-fine-portrait"
+  },
+  {
+    "id": "vivid-portrait",
+    "name": "Vivid portrait",
+    "inspiredBy": "Kodak Portra 400 VC",
+    "group": "colour",
+    "table": "look-vivid-portrait"
+  },
+  {
+    "id": "punchy-negative",
+    "name": "Punchy negative",
+    "inspiredBy": "Kodak Portra 800 HC",
+    "group": "colour",
+    "table": "look-punchy-negative"
+  },
+  {
+    "id": "daylight",
+    "name": "Daylight",
+    "inspiredBy": "Fujifilm Superia 200",
+    "group": "fuji",
+    "table": "look-daylight"
+  },
+  {
+    "id": "party",
+    "name": "Party",
+    "inspiredBy": "Fujifilm Superia X-Tra 800",
+    "group": "fuji",
+    "table": "look-party"
+  },
+  {
+    "id": "heritage-slide",
+    "name": "Heritage slide",
+    "inspiredBy": "Kodak Kodachrome 25",
+    "group": "colour",
+    "table": "look-heritage-slide"
+  },
+  {
+    "id": "bright-slide",
+    "name": "Bright slide",
+    "inspiredBy": "Kodak Elite Chrome 200",
+    "group": "colour",
+    "table": "look-bright-slide"
+  },
+  {
+    "id": "crisp-slide",
+    "name": "Crisp slide",
+    "inspiredBy": "Fujifilm Provia 400X",
+    "group": "fuji",
+    "table": "look-crisp-slide"
+  },
+  {
+    "id": "dusty-slide",
+    "name": "Dusty slide",
+    "inspiredBy": "Polaroid Polachrome",
+    "group": "colour",
+    "table": "look-dusty-slide"
+  },
+  {
+    "id": "cool-instant",
+    "name": "Cool instant",
+    "inspiredBy": "Fujifilm FP-100C",
+    "group": "fuji",
+    "table": "look-cool-instant"
+  },
+  {
+    "id": "warm-instant",
+    "name": "Warm instant",
+    "inspiredBy": "Polaroid 690",
+    "group": "colour",
+    "table": "look-warm-instant"
+  },
+  {
+    "id": "redscale",
+    "name": "Redscale",
+    "inspiredBy": "Lomography Redscale 100",
+    "group": "colour",
+    "table": "look-redscale"
+  },
+  {
+    "id": "clean-mono",
+    "name": "Clean mono",
+    "inspiredBy": "Ilford Delta 100",
+    "group": "blackAndWhite",
+    "table": "look-clean-mono"
+  },
+  {
+    "id": "vintage-mono",
+    "name": "Vintage mono",
+    "inspiredBy": "Agfa APX 100",
+    "group": "blackAndWhite",
+    "table": "look-vintage-mono"
+  },
+  {
+    "id": "low-light-mono",
+    "name": "Low light mono",
+    "inspiredBy": "Fujifilm Neopan 1600",
+    "group": "fuji",
+    "table": "look-low-light-mono"
+  },
+  {
+    "id": "infrared-mono",
+    "name": "Infrared mono",
+    "inspiredBy": "Kodak HIE infrared",
+    "group": "blackAndWhite",
+    "table": "look-infrared-mono"
+  },
+  {
+    "id": "instant-mono",
+    "name": "Instant mono",
+    "inspiredBy": "Polaroid 667",
+    "group": "blackAndWhite",
+    "table": "look-instant-mono"
   }
 ]
