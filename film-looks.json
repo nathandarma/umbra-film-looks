@@ -1,0 +1,114 @@
+[
+  {
+    "id": "vivid-slide",
+    "name": "Vivid slide",
+    "inspiredBy": "Fujifilm Velvia 50",
+    "group": "fuji",
+    "table": "look-vivid-slide"
+  },
+  {
+    "id": "true-slide",
+    "name": "True slide",
+    "inspiredBy": "Fujifilm Provia 100F",
+    "group": "fuji",
+    "table": "look-true-slide"
+  },
+  {
+    "id": "soft-slide",
+    "name": "Soft slide",
+    "inspiredBy": "Fujifilm Astia 100F",
+    "group": "fuji",
+    "table": "look-soft-slide"
+  },
+  {
+    "id": "real-colour",
+    "name": "Real colour",
+    "inspiredBy": "Fujifilm Superia Reala 100",
+    "group": "fuji",
+    "table": "look-real-colour"
+  },
+  {
+    "id": "pastel-portrait",
+    "name": "Pastel portrait",
+    "inspiredBy": "Fujifilm Pro 400H",
+    "group": "fuji",
+    "table": "look-pastel-portrait"
+  },
+  {
+    "id": "warm-portrait",
+    "name": "Warm portrait",
+    "inspiredBy": "Fujifilm Pro 800Z",
+    "group": "fuji",
+    "table": "look-warm-portrait"
+  },
+  {
+    "id": "everyday",
+    "name": "Everyday",
+    "inspiredBy": "Fujifilm Superia 400",
+    "group": "fuji",
+    "table": "look-everyday"
+  },
+  {
+    "id": "instant",
+    "name": "Instant",
+    "inspiredBy": "Fujifilm FP-100C",
+    "group": "fuji",
+    "table": "look-instant"
+  },
+  {
+    "id": "fine-mono",
+    "name": "Fine mono",
+    "inspiredBy": "Fujifilm Neopan Acros 100",
+    "group": "fuji",
+    "table": "look-fine-mono"
+  },
+  {
+    "id": "golden-negative",
+    "name": "Golden negative",
+    "inspiredBy": "Kodak Portra 400",
+    "group": "colour",
+    "table": "look-golden-negative"
+  },
+  {
+    "id": "saturated-negative",
+    "name": "Saturated negative",
+    "inspiredBy": "Kodak Ektar 100",
+    "group": "colour",
+    "table": "look-saturated-negative"
+  },
+  {
+    "id": "classic-slide",
+    "name": "Classic slide",
+    "inspiredBy": "Kodak Kodachrome 64",
+    "group": "colour",
+    "table": "look-classic-slide"
+  },
+  {
+    "id": "faded-instant",
+    "name": "Faded instant",
+    "inspiredBy": "Polaroid 669",
+    "group": "colour",
+    "table": "look-faded-instant"
+  },
+  {
+    "id": "classic-mono",
+    "name": "Classic mono",
+    "inspiredBy": "Kodak Tri-X 400",
+    "group": "blackAndWhite",
+    "table": "look-classic-mono"
+  },
+  {
+    "id": "smooth-mono",
+    "name": "Smooth mono",
+    "inspiredBy": "Ilford Pan F Plus 50",
+    "group": "blackAndWhite",
+    "table": "look-smooth-mono"
+  },
+  {
+    "id": "retro-mono",
+    "name": "Retro mono",
+    "inspiredBy": "Rollei Retro 80s",
+    "group": "blackAndWhite",
+    "table": "look-retro-mono"
+  }
+]
